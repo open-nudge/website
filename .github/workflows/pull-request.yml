@@ -37,12 +37,7 @@ jobs:
         with:
           disable-sudo-and-containers: true
           egress-policy: "block"
-          allowed-endpoints: |
-            github.com:443
-            *.actions.githubusercontent.com:443
-            codeload.github.com:443
-            results-receiver.actions.githubusercontent.com:443
-            *.blob.core.windows.net:443
+          allowed-endpoints: >
             api.github.com:443
       - name: "Lint Pull Request"
         uses: "amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5" # v6.1.4

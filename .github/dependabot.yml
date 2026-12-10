@@ -1,44 +1,44 @@
 # SPDX-FileCopyrightText: © 2026 open-nudge <https://github.com/open-nudge>
 # SPDX-License-Identifier: Apache-2.0
 
-# Weekly updates, one pull request per ecosystem (every dependency in a single
-# group; security updates still come on their own). `cooldown` waits 7 days
-# after a release before proposing it (supply-chain hardening). `fix` commit
-# prefix: pull request titles pass the Pull Request check (pull-request.yml).
-# prek hooks are updated by prek itself (prek.toml, `npm run update:hooks`).
+# Weekly updates (Saturday) in a single pull request: npm and GitHub Actions
+# share one multi-ecosystem group, so merging it never leaves a second update
+# branch out of date with main (strict required status checks). Security
+# updates still come on their own. `cooldown` waits 7 days after a release
+# before proposing it (supply-chain hardening). `fix` commit prefix: pull
+# request titles pass the Pull Request check (pull-request.yml). prek hooks
+# are updated by prek itself (prek.toml, `npm run update:hooks`).
 
 ---
 version: 2
+multi-ecosystem-groups:
+  dependencies:
+    schedule:
+      interval: "weekly"
+      day: "saturday"
+    commit-message:
+      prefix: "fix"
+
 updates:
   - package-ecosystem: "npm"
     directory: "/"
-    schedule:
-      interval: "weekly"
+    patterns:
+      - "*"
+    multi-ecosystem-group: "dependencies"
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: "fix"
     # @astrojs/check (latest 0.9.12) peers typescript ^5 || ^6; drop this
     # once a release accepts TypeScript 7
     ignore:
       - dependency-name: "typescript"
         update-types:
           - "version-update:semver-major"
-    groups:
-      npm:
-        patterns:
-          - "*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
-    schedule:
-      interval: "weekly"
+    patterns:
+      - "*"
+    multi-ecosystem-group: "dependencies"
     cooldown:
       default-days: 7
-    commit-message:
-      prefix: "fix"
-    groups:
-      actions:
-        patterns:
-          - "*"
 ...

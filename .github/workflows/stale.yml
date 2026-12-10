@@ -30,12 +30,7 @@ jobs:
           disable-sudo-and-containers: true
           egress-policy: "block"
           allowed-endpoints: >
-            *.actions.githubusercontent.com:443
-            codeload.github.com:443
-            results-receiver.actions.githubusercontent.com:443
-            *.blob.core.windows.net:443
             api.github.com:443
-            github.com:443
       - name: "Mark stale PRs"
         uses: "actions/stale@4391f3da665fdf50b6810c1a66712fb9ba21aa93" # v11.0.0
         with:

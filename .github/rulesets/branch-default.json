@@ -45,6 +45,10 @@
           {
             "context": "Security Secrets",
             "integration_id": 15368
+          },
+          {
+            "context": "Security zizmor",
+            "integration_id": 15368
           }
         ]
       }
