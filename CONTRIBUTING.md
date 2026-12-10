@@ -242,7 +242,7 @@ CI runs on every pull request:
 - **Policy**: every commit is signed off, GPG signed and spelled correctly
   (conform, `.conform.yaml`).
 - **Security Secrets**: trufflehog (verified secrets in the history).
-- **Security zizmor**: workflow audit, when workflows change.
+- **Security zizmor**: workflow audit.
 - **CodeQL**: code scanning (GitHub default setup, once the repository is
   public).
 

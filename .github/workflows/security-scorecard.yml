@@ -44,19 +44,12 @@ jobs:
           disable-sudo: true
           egress-policy: "block"
           allowed-endpoints: >
-            *.actions.githubusercontent.com:443
-            codeload.github.com:443
-            results-receiver.actions.githubusercontent.com:443
-            *.blob.core.windows.net:443
             api.deps.dev:443
             api.github.com:443
             api.osv.dev:443
             api.scorecard.dev:443
-            api.securityscorecards.dev:443
-            auth.docker.io:443
             fulcio.sigstore.dev:443
             github.com:443
-            index.docker.io:443
             oss-fuzz-build-logs.storage.googleapis.com:443
             rekor.sigstore.dev:443
             tuf-repo-cdn.sigstore.dev:443
