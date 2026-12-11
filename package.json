@@ -36,5 +36,11 @@
     "@j178/prek": "0.6.0",
     "@types/node": "26.6.11",
     "typescript": "6.0.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
