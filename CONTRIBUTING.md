@@ -237,8 +237,7 @@ prek.toml, biome.jsonc   checks (and the configuration files they point to)
 CI runs on every pull request:
 
 - **Build**: type check and build (`deploy.yml`).
-- **Pull Request**: the title starts with `feat:` or `fix:` (no scope, lowercase
-  subject).
+- **Pull Request**: the title starts with `feat:` or `fix:` (no scope).
 - **Policy**: every commit is signed off, GPG signed and spelled correctly
   (conform, `.conform.yaml`).
 - **Security Secrets**: trufflehog (verified secrets in the history).
