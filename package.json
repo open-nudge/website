@@ -26,13 +26,13 @@
   },
   "dependencies": {
     "@shikijs/themes": "4.6.1",
-    "astro": "7.5.1",
-    "marked": "18.4.1",
+    "astro": "7.5.2",
+    "marked": "18.4.2",
     "yaml": "2.9.1"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@j178/prek": "0.6.1",
     "@types/node": "26.6.12",
     "typescript": "6.0.3"
